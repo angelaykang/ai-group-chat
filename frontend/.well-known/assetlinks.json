@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.helloworld.groupchat.twa",
+      "sha256_cert_fingerprints": [
+        "1F:B4:F0:70:A8:8D:1A:E1:08:4D:D7:E5:9B:4B:82:F2:05:7B:6F:70:23:04:CA:A2:90:20:5A:4A:D0:84:33:A4"
+      ]
+    }
+  }
+]
